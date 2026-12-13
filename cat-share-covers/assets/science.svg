@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     width="1402" height="1122" viewBox="0 0 1402 1122" stroke-linecap="round" stroke-linejoin="round">
+  <title>猫咪科普</title>
+  <desc>戴圆眼镜的狸花猫正在读一本带鱼骨图案的书，身边有书堆与灯泡。</desc>
+  <defs>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#c0804a"/><stop offset="1" stop-color="#e6ad78"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff8e9"/><stop offset="1" stop-color="#ffefd5"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#a4dac4"/><stop offset=".55" stop-color="#96cfb8"/><stop offset="1" stop-color="#afe0c9"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="0" y1="0" x2=".6" y2="1">
+      <stop stop-color="#ffdfab" stop-opacity=".12"/>
+      <stop offset=".65" stop-color="#fff2d6" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#fff2d6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g id="background" inkscape:groupmode="layer" inkscape:label="背景">
+    <rect width="1402" height="1122" fill="#fef8f2"/>
+    <path fill="#efd5c4" d="M85 1030C85 997 324 979 626 979S1170 1007 1170 1041 942 1098 672 1098 85 1070 85 1030Z"/>
+  </g>
+
+  <g id="heading" inkscape:groupmode="layer" inkscape:label="标题 · 猫咪科普">
+    <g id="title-ears" inkscape:label="标题猫耳" stroke="#401703" stroke-width="14" fill="#ffb66f">
+      <path d="M338 97C337 79 343 48 353 44Q365 36 403 71"/>
+      <path d="M437 66Q446 42 464 27Q476 17 488 33Q503 51 507 71"/>
+      <path stroke="none" fill="#ff9987" d="M357 93Q355 53 370 65L389 80Q373 84 357 93ZM456 69Q471 22 486 67L486 72Z"/>
+    </g>
+    <g id="letter-mao" inkscape:label="猫" fill="#411704">
+      <path d="M279 122Q288 105 318 122L325 126 334 113C345 101 375 113 360 136L351 150Q386 183 386 259C392 321 311 317 316 284Q317 270 335 270 352 271 345 232L327 253C310 274 280 250 300 231L334 195 326 182 309 200C292 215 269 193 284 177L302 156 282 145Q272 137 279 122Z"/>
+      <g fill="none" stroke="#411704" stroke-width="32">
+        <path d="M384 132 500 109M404 103 416 143M467 93 471 131"/>
+      </g>
+      <g transform="rotate(-11 457 217)" stroke="#411704" fill="none">
+        <rect x="407" y="174" width="100" height="88" rx="19" stroke-width="31"/>
+        <path d="M457 179V259M409 218H506" stroke-width="25"/>
+      </g>
+    </g>
+    <g id="letter-mi" transform="translate(3 0)" inkscape:label="咪" fill="none" stroke="#411704">
+      <rect x="551" y="125" width="42" height="78" rx="18" stroke-width="29" transform="rotate(-5 572 164)"/>
+      <path stroke-width="30" d="M620 99 631 116M712 93 704 111M624 156 717 147"/>
+      <path stroke-width="34" d="M665 80 671 238M660 169Q637 205 621 223M680 174Q697 196 718 217"/>
+    </g>
+    <g id="letter-ke" inkscape:label="科" fill="none" stroke="#411704">
+      <path stroke-width="31" d="M767 89 809 84M759 137H811M790 96 786 239M788 150 753 200M790 158 811 180M849 99 860 108M844 145 855 153"/>
+      <path stroke-width="34" d="M900 85 887 249M842 194 918 190"/>
+    </g>
+    <g id="letter-pu" inkscape:label="普" fill="none" stroke="#411704" transform="rotate(10 1033 177)">
+      <path stroke-width="30" d="M963 108H1090M986 81 995 93M1060 93 1069 79M1007 110V166M1051 110V166M967 141 973 149M1091 140 1084 147M954 175H1105"/>
+      <rect x="974" y="214" width="106" height="65" rx="23" stroke-width="29"/>
+      <path d="M976 246H1043" stroke-width="20"/>
+    </g>
+    <g id="heading-flourishes" inkscape:label="标题装饰" fill="#ff7454">
+      <path d="M246 194 207 171C190 163 207 136 223 149L258 181Q265 189 256 194Q252 197 246 194ZM240 219C255 221 254 238 241 239L187 243C165 243 166 208 189 211ZM218 281 255 258C265 253 271 263 265 270L235 298C222 308 206 291 218 281Z"/>
+      <path transform="translate(1402 0) scale(-1 1)" d="M246 194 207 171C190 163 207 136 223 149L258 181Q265 189 256 194Q252 197 246 194ZM240 219C255 221 254 238 241 239L187 243C165 243 166 208 189 211ZM218 281 255 258C265 253 271 263 265 270L235 298C222 308 206 291 218 281Z"/>
+      <path stroke="#ff7454" stroke-width="17" fill="none" d="M399 326Q693 231 969 320"/>
+    </g>
+  </g>
+
+  <g id="decorations" inkscape:groupmode="layer" inkscape:label="点缀 · 爪印与星光">
+    <g id="paw-left" inkscape:label="左爪印" fill="#f4ddce">
+      <path d="M179 637Q187 603 216 619C234 628 228 645 216 646Q209 647 201 653C187 664 175 652 179 637Z"/>
+      <ellipse cx="163" cy="625" rx="10" ry="13" transform="rotate(-45 163 625)"/>
+      <ellipse cx="181" cy="600" rx="10" ry="13" transform="rotate(-36 181 600)"/>
+      <ellipse cx="206" cy="595" rx="8" ry="11" transform="rotate(42 206 595)"/>
+      <ellipse cx="222" cy="604" rx="7" ry="10" transform="rotate(26 222 604)"/>
+      <path fill="none" stroke="#f5d9c5" stroke-width="8" stroke-dasharray="9 14" d="M119 734Q166 720 172 676"/>
+    </g>
+    <g id="paw-right" inkscape:label="右爪印" fill="#f4ddce">
+      <path d="M1234 686Q1257 661 1271 693C1280 712 1266 718 1256 711Q1250 707 1238 708C1226 709 1224 696 1234 686Z"/>
+      <ellipse cx="1228" cy="669" rx="7" ry="10" transform="rotate(-35 1228 669)"/>
+      <ellipse cx="1239" cy="659" rx="7" ry="11" transform="rotate(-48 1239 659)"/>
+      <ellipse cx="1260" cy="658" rx="10" ry="12" transform="rotate(19 1260 658)"/>
+      <ellipse cx="1283" cy="676" rx="10" ry="11" transform="rotate(35 1283 676)"/>
+      <path fill="none" stroke="#f5d9c5" stroke-width="8" stroke-dasharray="10 14" d="M1292 732Q1304 778 1253 800"/>
+    </g>
+    <path fill="#ffda29" stroke="#401703" stroke-width="10" d="M387 456Q382 485 356 492Q382 498 389 529Q392 501 419 491Q393 486 387 456ZM350 546Q346 568 328 573Q346 576 351 599Q355 578 374 572Q354 568 350 546Z"/>
+    <path stroke="#ffce25" stroke-width="17" d="M638 339 655 367M688 320 691 359M739 332 726 362"/>
+  </g>
+
+  <g id="bulb" inkscape:groupmode="layer" inkscape:label="灯泡">
+    <path stroke="#ffce27" stroke-width="17" d="M1031 358V386M1096 373 1079 399M1142 418 1113 432M1151 478 1123 475"/>
+    <path fill="#ffdd53" stroke="#411704" stroke-width="10.5" d="M977 533C978 510 964 510 962 482C959 425 1029 397 1071 436C1105 467 1090 519 1053 534Q1043 537 1036 551Z"/>
+    <path fill="none" stroke="#ec9714" stroke-width="8.5" d="M998 536 1006 501C990 498 994 475 1008 478Q1018 480 1015 497L1026 502C1033 478 1059 490 1045 505Q1039 511 1032 508L1016 543"/>
+    <path fill="none" stroke="#fff8d5" stroke-width="12" d="M991 457Q998 445 1011 441"/>
+    <path fill="#d5d6d5" stroke="#411704" stroke-width="10" d="M977 533 1035 550Q1032 571 1014 579Q1007 585 993 581Q981 578 979 567Q965 553 977 533Z"/>
+    <path stroke="#411704" stroke-width="9" d="M974 553 1024 569"/>
+  </g>
+
+  <g id="stack" inkscape:groupmode="layer" inkscape:label="书堆">
+    <g id="lavender-book" inkscape:label="紫色书">
+      <path fill="#cfb9da" d="M309 1044 143 1017C106 1012 109 935 152 925L319 887 516 918 492 1001Z"/>
+      <path fill="none" stroke="#ecdcf4" stroke-width="9" d="M141 934 309 965"/>
+      <path fill="none" stroke="#411704" stroke-width="11" d="M309 1044 143 1017C106 1012 109 935 152 925L319 887 516 918 492 1001Z"/>
+      <path fill="url(#paper)" stroke="#411704" stroke-width="10" d="M316 965 497 922 508 996 323 1040C293 1048 290 971 316 965Z"/>
+      <path stroke="#f9debf" stroke-width="7" d="M339 997 459 969"/>
+    </g>
+    <g id="yellow-book" inkscape:label="黄色书">
+      <path fill="#ffda68" stroke="#411704" stroke-width="10.5" d="M307 946 161 921C130 915 129 852 163 843L297 813Q306 811 318 814L471 835 469 903Q322 948 307 946Z"/>
+      <path stroke="#d48a21" stroke-width="8" d="M179 851 304 872"/>
+      <path fill="url(#paper)" stroke="#65310e" stroke-width="10" d="M316 873 463 839 473 904 320 942C294 949 288 880 316 873Z"/>
+      <path stroke="#f9debf" stroke-width="7" d="M334 905 443 878"/>
+    </g>
+  </g>
+
+  <g id="cat" inkscape:groupmode="layer" inkscape:label="狸花猫 · 头部与身体">
+    <g id="tail" inkscape:label="尾巴">
+      <path fill="#d79559" d="M950 928C1056 929 1100 835 1075 801C1034 733 1105 697 1147 742C1208 816 1152 1006 947 1013Z"/>
+      <path fill="#54382b" d="M1080 806Q1121 762 1168 796L1167 842Q1125 808 1080 834ZM1071 861Q1118 862 1147 903L1114 950Q1105 893 1050 886ZM997 925 1028 912Q1075 929 1061 989L1013 1004Q1034 955 997 925Z"/>
+      <path fill="none" stroke="#411704" stroke-width="12" d="M950 928C1056 929 1100 835 1075 801C1034 733 1105 697 1147 742C1208 816 1152 1006 947 1013Z"/>
+    </g>
+    <path id="body" fill="url(#fur)" stroke="#411704" stroke-width="12" d="M505 660Q389 888 549 1059Q704 1026 862 1059Q1036 875 902 644Z"/>
+    <g id="head" inkscape:label="头部">
+      <path fill="url(#fur)" d="M492 502C481 452 489 371 518 362Q547 350 632 411Q682 392 751 401C794 353 844 328 862 343C880 354 895 408 890 466Q970 556 905 656Q724 916 484 655Q444 582 492 502Z"/>
+      <path id="muzzle" fill="#fff3df" d="M559 660Q570 628 644 564C707 504 738 480 809 543Q899 601 912 646L892 707 707 777 550 687Z"/>
+      <path id="ears" fill="#ff9a8b" d="M521 461Q519 382 544 393Q565 400 592 424Q598 429 591 431Q560 441 527 473Q521 478 521 461ZM797 408Q838 356 850 372Q863 384 864 442Q864 447 859 443Q827 420 798 414Q793 414 797 408Z"/>
+      <path id="forehead-stripes" fill="#533729" d="M642 411Q653 425 668 461C677 481 696 477 689 449Q685 426 672 402ZM689 400Q701 414 715 462C722 478 739 472 737 449Q735 420 723 398ZM740 400Q749 414 759 455C765 476 781 467 778 440Q776 414 768 390L751 401Z"/>
+      <path id="cheek-stripes" fill="#57392a" d="M469 555Q505 539 547 549C560 552 559 565 544 566Q497 573 466 589ZM471 619Q505 598 548 595C563 593 563 607 553 611Q510 631 486 649ZM921 514Q887 518 892 532Q893 538 929 541ZM931 566Q894 561 896 574Q898 580 933 594Z"/>
+      <path fill="none" stroke="#411704" stroke-width="14" d="M492 502C481 452 489 371 518 362Q547 350 632 411Q682 392 751 401C794 353 844 328 862 343C880 354 895 408 890 466Q970 556 905 656Q724 916 484 655Q444 582 492 502Z"/>
+      <g id="smile" inkscape:label="笑脸">
+        <path fill="#ff8470" d="M709 609Q728 613 739 590Q748 609 768 606Q772 663 739 663Q708 662 709 609Z"/>
+        <path fill="#ffa392" d="M712 635Q741 617 766 636Q757 665 738 663Q721 662 712 635Z"/>
+        <path fill="none" stroke="#411704" stroke-width="10" d="M709 609Q708 662 739 663Q772 662 768 606M698 600C706 618 739 608 739 589C740 603 771 616 779 595"/>
+      </g>
+    </g>
+    <g id="glasses" inkscape:label="圆框眼镜" stroke="#411704" stroke-width="10.5">
+      <circle cx="640" cy="567" r="65" fill="url(#lens)"/>
+      <circle cx="822" cy="552" r="60" fill="url(#lens)"/>
+      <path fill="none" d="M562 571H574M707 570Q732 546 765 563M881 543H890"/>
+      <path stroke="#fff6d4" stroke-opacity=".35" stroke-width="8" d="M611 523 616 529"/>
+    </g>
+    <g id="eyes" inkscape:label="眼睛" fill="#411704">
+      <ellipse cx="663" cy="570" rx="20" ry="22"/>
+      <ellipse cx="804" cy="559" rx="19" ry="22"/>
+    </g>
+  </g>
+
+  <g id="encyclopedia" inkscape:groupmode="layer" inkscape:label="百科书">
+    <g id="pages" inkscape:label="书页">
+      <path fill="url(#paper)" stroke="#411704" stroke-width="11" d="M407 700Q404 666 440 670Q440 649 461 651C589 657 687 698 707 754C728 703 826 655 950 648Q970 647 970 666Q1006 662 1004 700L710 828Z"/>
+      <path stroke="#edc79f" stroke-width="7" fill="none" d="M440 674Q603 687 677 745M739 745Q798 685 971 669"/>
+    </g>
+    <g id="cover" inkscape:label="薄荷绿封皮">
+      <path fill="url(#mint)" stroke="#411704" stroke-width="12" d="M407 690Q406 699 422 702C511 711 644 733 669 760C678 770 733 772 747 760C772 730 910 706 991 697Q1004 697 1003 686Q1019 686 1015 708L953 988Q949 1002 931 1004L763 1044C748 1068 671 1069 652 1044L471 996Q456 995 454 979L394 705Q391 691 407 690Z"/>
+      <path fill="none" stroke="#61ab93" stroke-width="10.5" d="M485 953 468 759Q468 743 482 747Q577 759 654 789C674 812 742 814 763 790Q817 761 946 738Q961 735 956 757L928 951Q925 960 911 963Q833 982 758 1010C727 1033 684 1029 655 1009Q593 988 485 964Z"/>
+      <path fill="#d9f3df" d="M675 774Q721 781 747 768Q776 745 846 732Q790 746 757 770Q731 793 675 774Z"/>
+    </g>
+    <path id="bookmark" inkscape:label="珊瑚色书签" stroke="#411704" stroke-width="10.5" fill="#ff8562" d="M839 720Q842 712 854 710L908 699Q932 695 932 729L933 799Q933 809 925 805L896 788 870 810Q860 816 860 806L859 741Q859 722 839 720Z"/>
+    <g id="fish" inkscape:label="鱼骨图案">
+      <path fill="#fff5e1" stroke="#61ab93" stroke-width="11" d="M596 882Q616 844 664 834Q681 829 685 846Q696 886 685 925Q681 944 664 939Q621 931 597 897Q592 889 596 882Z"/>
+      <circle fill="#61ab93" cx="648" cy="879" r="10.5"/>
+      <path fill="none" stroke="#61ab93" stroke-width="36" d="M705 847V925M732 852V919M758 862V909M705 886H789"/>
+      <path fill="#fff5e1" stroke="#61ab93" stroke-width="11" d="M770 885C795 826 840 832 805 884C840 930 794 939 770 885Z"/>
+      <path fill="none" stroke="#fff5e1" stroke-width="13.5" d="M705 847V925M732 852V919M758 862V909"/>
+      <path stroke="#fff5e1" stroke-width="15" d="M676 886 785 885"/>
+    </g>
+  </g>
+
+  <g id="paws" inkscape:groupmode="layer" inkscape:label="猫爪 · 前景">
+    <g id="forepaws" inkscape:label="前爪" fill="url(#paper)" stroke="#411704" stroke-width="12">
+      <path d="M442 767C449 731 393 712 371 750C348 790 382 850 424 834Q448 825 444 802Q455 781 442 767Z"/>
+      <path d="M966 768C958 729 1015 714 1036 750C1060 795 1025 850 981 834Q960 825 964 802Q951 781 966 768Z"/>
+      <path fill="none" stroke="#ae703e" stroke-width="7" d="M419 765Q429 762 438 766M421 798Q432 796 439 799M990 765Q980 762 971 766M987 798Q976 796 969 799"/>
+    </g>
+    <g id="left-foot" inkscape:label="左脚" transform="rotate(-36 528 1000)">
+      <ellipse cx="528" cy="1000" rx="61" ry="77" fill="url(#paper)" stroke="#411704" stroke-width="12"/>
+      <g fill="#ff9684">
+        <ellipse cx="522" cy="1015" rx="26" ry="25"/>
+        <ellipse cx="499" cy="972" rx="10" ry="13"/>
+        <ellipse cx="529" cy="962" rx="11" ry="15"/>
+        <ellipse cx="557" cy="980" rx="11" ry="14"/>
+      </g>
+    </g>
+    <g id="right-foot" inkscape:label="右脚" transform="rotate(36 882 1000)">
+      <ellipse cx="882" cy="1000" rx="61" ry="77" fill="url(#paper)" stroke="#411704" stroke-width="12"/>
+      <g fill="#ff9684">
+        <ellipse cx="888" cy="1015" rx="26" ry="25"/>
+        <ellipse cx="911" cy="972" rx="10" ry="13"/>
+        <ellipse cx="881" cy="962" rx="11" ry="15"/>
+        <ellipse cx="853" cy="980" rx="11" ry="14"/>
+      </g>
+    </g>
+  </g>
+</svg>
