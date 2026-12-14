@@ -50,19 +50,19 @@ description: 为校园猫谱、HNUCatDex 及其学校分支设计微信小程序
 
 | 页面 | 高清原画／编辑稿 | 原图构图 | 学校定制示例（可选） |
 | --- | --- | --- | --- |
-| 校园猫谱 | [PNG](assets/genealogy.png) · [SVG](assets/genealogy.svg) | 三只猫向观众举起图鉴，书页正向朝外 | 礼堂从书脊弹起，猫爪碰屋檐，爪印沿书页通向台阶 |
-| 拍照识猫 | [PNG](assets/recognize.png) · [SVG](assets/recognize.svg) | 手机取景框中的重点色猫，识别成功标记 | 猫坐在窗台上，取景框边缘露出校园建筑的窗棂 |
-| 喵地图 | [PNG](assets/map.png) · [SVG](assets/map.svg) | 折叠地图上的爪印与定位标记 | 用地标标出爪印路线的终点 |
-| 喵友圈 | [PNG](assets/followFeed.png) · [SVG](assets/followFeed.svg) | 两只猫分享一张照片 | 照片里的猫在校树下打盹，身后露出熟悉的长廊 |
-| 猫乐园 | [PNG](assets/joy.png) · [SVG](assets/joy.svg) | 纸箱猫、翻牌、拼图、合成咪 | 让几块拼图刚好拼出校门轮廓 |
-| 徽章口袋 | [PNG](assets/badge.png) · [SVG](assets/badge.svg) | 转动扭蛋机，展示抽出的徽章 | 从扭蛋中抽出校园地标徽章 |
-| 我的成就 | [PNG](assets/myAchievement.png) · [SVG](assets/myAchievement.svg) | 戴奖牌的猫与徽章收藏盒 | 收藏盒中陈列一枚校花珐琅徽章 |
-| 榜单 | [PNG](assets/leaderboard.png) · [SVG](assets/leaderboard.svg) | 三层领奖台与爪印奖杯 | 在奖杯上用屋脊轮廓做浮雕 |
-| 数据看板 | [PNG](assets/dashboard.png) · [SVG](assets/dashboard.svg) | 讲师猫与示意图表 | 用学校代表色区分图表，保留讲解空间 |
-| 猫咪科普 | [PNG](assets/science.png) · [SVG](assets/science.svg) | 狸花猫自己读书，鱼骨封面朝外 | 让校树的叶片从书页间露出，充当书签 |
-| 公告 | [PNG](assets/news.png) · [SVG](assets/news.svg) | 扩音器与公告板 | 公告栏顶棚沿用校园建筑的檐口造型 |
-| 投喂罐头 | [PNG](assets/reward.png) · [SVG](assets/reward.svg) | 橘白猫拉开罐头 | 把校舍剪影印在罐身标签上，顺着罐身弧度变形 |
-| 成为特邀用户 | [PNG](assets/inviteUser.png) · [SVG](assets/inviteUser.svg) | 递出带猫爪火漆的邀请函 | 在邮票或火漆上压印校门图案 |
+| 校园猫谱 | [PNG](assets/references/png/genealogy.png) · [SVG](assets/references/svg/genealogy.svg) | 三只猫向观众举起图鉴，书页正向朝外 | 礼堂从书脊弹起，猫爪碰屋檐，爪印沿书页通向台阶 |
+| 拍照识猫 | [PNG](assets/references/png/recognize.png) · [SVG](assets/references/svg/recognize.svg) | 手机取景框中的重点色猫，识别成功标记 | 猫坐在窗台上，取景框边缘露出校园建筑的窗棂 |
+| 喵地图 | [PNG](assets/references/png/map.png) · [SVG](assets/references/svg/map.svg) | 折叠地图上的爪印与定位标记 | 用地标标出爪印路线的终点 |
+| 喵友圈 | [PNG](assets/references/png/followFeed.png) · [SVG](assets/references/svg/followFeed.svg) | 两只猫分享一张照片 | 照片里的猫在校树下打盹，身后露出熟悉的长廊 |
+| 猫乐园 | [PNG](assets/references/png/joy.png) · [SVG](assets/references/svg/joy.svg) | 纸箱猫、翻牌、拼图、合成咪 | 让几块拼图刚好拼出校门轮廓 |
+| 徽章口袋 | [PNG](assets/references/png/badge.png) · [SVG](assets/references/svg/badge.svg) | 转动扭蛋机，展示抽出的徽章 | 从扭蛋中抽出校园地标徽章 |
+| 我的成就 | [PNG](assets/references/png/myAchievement.png) · [SVG](assets/references/svg/myAchievement.svg) | 戴奖牌的猫与徽章收藏盒 | 收藏盒中陈列一枚校花珐琅徽章 |
+| 榜单 | [PNG](assets/references/png/leaderboard.png) · [SVG](assets/references/svg/leaderboard.svg) | 三层领奖台与爪印奖杯 | 在奖杯上用屋脊轮廓做浮雕 |
+| 数据看板 | [PNG](assets/references/png/dashboard.png) · [SVG](assets/references/svg/dashboard.svg) | 讲师猫与示意图表 | 用学校代表色区分图表，保留讲解空间 |
+| 猫咪科普 | [PNG](assets/references/png/science.png) · [SVG](assets/references/svg/science.svg) | 狸花猫自己读书，鱼骨封面朝外 | 让校树的叶片从书页间露出，充当书签 |
+| 公告 | [PNG](assets/references/png/news.png) · [SVG](assets/references/svg/news.svg) | 扩音器与公告板 | 公告栏顶棚沿用校园建筑的檐口造型 |
+| 投喂罐头 | [PNG](assets/references/png/reward.png) · [SVG](assets/references/svg/reward.svg) | 橘白猫拉开罐头 | 把校舍剪影印在罐身标签上，顺着罐身弧度变形 |
+| 成为特邀用户 | [PNG](assets/references/png/inviteUser.png) · [SVG](assets/references/svg/inviteUser.svg) | 递出带猫爪火漆的邀请函 | 在邮票或火漆上压印校门图案 |
 
 封面中的图表只作示意。需要一批新场景时，先给一张代表稿供确认，已有定稿风格且用户明确委托批量时直接完成。
 

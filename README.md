@@ -6,26 +6,17 @@
 
 [![CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE)
 
-<a href="sample/genealogy.png"><img src="sample/genealogy.png" alt="校园猫谱，三只猫一起举起图鉴" width="31%"></a>
-<a href="sample/recognize.png"><img src="sample/recognize.png" alt="拍照识猫，长毛猫出现在取景框里" width="31%"></a>
-<a href="sample/map.png"><img src="sample/map.png" alt="喵地图，沿着爪印寻找校园猫咪" width="31%"></a>
+<a href="sample/png/genealogy.png"><img src="sample/png/genealogy.png" alt="校园猫谱，三只猫一起举起图鉴" width="31%"></a>
+<a href="sample/png/recognize.png"><img src="sample/png/recognize.png" alt="拍照识猫，长毛猫出现在取景框里" width="31%"></a>
+<a href="sample/png/map.png"><img src="sample/png/map.png" alt="喵地图，沿着爪印寻找校园猫咪" width="31%"></a>
 
 [全部封面](#全部封面) · [安装](#安装) · [用法](#用法) · [素材下载](#素材下载)
 
 </div>
 
-给出一个页面主题，画一张让人看得出猫咪在做什么的分享图。
+这套分享封面基于 [中大猫谱（笃行猫谱）](https://github.com/sysucats/zhongdamaopu) 的页面与功能设计。感谢原项目团队和社区贡献者。
 
 这里有 13 张可以直接使用的封面，也有一套让 AI 助手创作新场景的设计方法。你可以换上自己学校的猫、校树或建筑，也可以为新的功能、节日和校园活动从头构图。
-
-## 同一个首页，两种故事
-
-| 通用版 | 湖南大学版 |
-| :---: | :---: |
-| [![三只猫展示图鉴](sample/genealogy.png)](sample/genealogy.png) | [![湖南大学大礼堂从图鉴里弹起](sample/hnu/genealogy.png)](sample/hnu/genealogy.png) |
-| 三只猫举起图鉴，露出两位同伴的档案。 | 大礼堂从书页间弹起，橘猫伸爪碰了碰屋檐。 |
-
-两张图都保留了猫耳手写标题、深棕圆角描边和奶油白底。换到拍照识猫页，校园窗台可以成为猫咪的座位。换到喵友圈，熟悉的长廊可以出现在猫咪分享的照片里。
 
 ## 安装
 
@@ -80,21 +71,23 @@
 
 ## 素材下载
 
+小程序可直接使用[分享 PNG](sample/png)。创作新封面时，参考[高清原画](cat-share-covers/assets/references/png)。如需修改标题、配色或图层，下载[可编辑 SVG](cat-share-covers/assets/references/svg)。
+
 | 页面 | 分享 PNG · 1000 × 800 | 原画 PNG · 1402 × 1122 | 可编辑 SVG |
 | --- | --- | --- | --- |
-| 校园猫谱 | [分享图](sample/genealogy.png) | [原画](cat-share-covers/assets/genealogy.png) | [矢量稿](cat-share-covers/assets/genealogy.svg) |
-| 拍照识猫 | [分享图](sample/recognize.png) | [原画](cat-share-covers/assets/recognize.png) | [矢量稿](cat-share-covers/assets/recognize.svg) |
-| 喵地图 | [分享图](sample/map.png) | [原画](cat-share-covers/assets/map.png) | [矢量稿](cat-share-covers/assets/map.svg) |
-| 喵友圈 | [分享图](sample/followFeed.png) | [原画](cat-share-covers/assets/followFeed.png) | [矢量稿](cat-share-covers/assets/followFeed.svg) |
-| 猫乐园 | [分享图](sample/joy.png) | [原画](cat-share-covers/assets/joy.png) | [矢量稿](cat-share-covers/assets/joy.svg) |
-| 徽章口袋 | [分享图](sample/badge.png) | [原画](cat-share-covers/assets/badge.png) | [矢量稿](cat-share-covers/assets/badge.svg) |
-| 我的成就 | [分享图](sample/myAchievement.png) | [原画](cat-share-covers/assets/myAchievement.png) | [矢量稿](cat-share-covers/assets/myAchievement.svg) |
-| 榜单 | [分享图](sample/leaderboard.png) | [原画](cat-share-covers/assets/leaderboard.png) | [矢量稿](cat-share-covers/assets/leaderboard.svg) |
-| 数据看板 | [分享图](sample/dashboard.png) | [原画](cat-share-covers/assets/dashboard.png) | [矢量稿](cat-share-covers/assets/dashboard.svg) |
-| 猫咪科普 | [分享图](sample/science.png) | [原画](cat-share-covers/assets/science.png) | [矢量稿](cat-share-covers/assets/science.svg) |
-| 公告 | [分享图](sample/news.png) | [原画](cat-share-covers/assets/news.png) | [矢量稿](cat-share-covers/assets/news.svg) |
-| 投喂罐头 | [分享图](sample/reward.png) | [原画](cat-share-covers/assets/reward.png) | [矢量稿](cat-share-covers/assets/reward.svg) |
-| 成为特邀用户 | [分享图](sample/inviteUser.png) | [原画](cat-share-covers/assets/inviteUser.png) | [矢量稿](cat-share-covers/assets/inviteUser.svg) |
+| 校园猫谱 | [分享图](sample/png/genealogy.png) | [原画](cat-share-covers/assets/references/png/genealogy.png) | [矢量稿](cat-share-covers/assets/references/svg/genealogy.svg) |
+| 拍照识猫 | [分享图](sample/png/recognize.png) | [原画](cat-share-covers/assets/references/png/recognize.png) | [矢量稿](cat-share-covers/assets/references/svg/recognize.svg) |
+| 喵地图 | [分享图](sample/png/map.png) | [原画](cat-share-covers/assets/references/png/map.png) | [矢量稿](cat-share-covers/assets/references/svg/map.svg) |
+| 喵友圈 | [分享图](sample/png/followFeed.png) | [原画](cat-share-covers/assets/references/png/followFeed.png) | [矢量稿](cat-share-covers/assets/references/svg/followFeed.svg) |
+| 猫乐园 | [分享图](sample/png/joy.png) | [原画](cat-share-covers/assets/references/png/joy.png) | [矢量稿](cat-share-covers/assets/references/svg/joy.svg) |
+| 徽章口袋 | [分享图](sample/png/badge.png) | [原画](cat-share-covers/assets/references/png/badge.png) | [矢量稿](cat-share-covers/assets/references/svg/badge.svg) |
+| 我的成就 | [分享图](sample/png/myAchievement.png) | [原画](cat-share-covers/assets/references/png/myAchievement.png) | [矢量稿](cat-share-covers/assets/references/svg/myAchievement.svg) |
+| 榜单 | [分享图](sample/png/leaderboard.png) | [原画](cat-share-covers/assets/references/png/leaderboard.png) | [矢量稿](cat-share-covers/assets/references/svg/leaderboard.svg) |
+| 数据看板 | [分享图](sample/png/dashboard.png) | [原画](cat-share-covers/assets/references/png/dashboard.png) | [矢量稿](cat-share-covers/assets/references/svg/dashboard.svg) |
+| 猫咪科普 | [分享图](sample/png/science.png) | [原画](cat-share-covers/assets/references/png/science.png) | [矢量稿](cat-share-covers/assets/references/svg/science.svg) |
+| 公告 | [分享图](sample/png/news.png) | [原画](cat-share-covers/assets/references/png/news.png) | [矢量稿](cat-share-covers/assets/references/svg/news.svg) |
+| 投喂罐头 | [分享图](sample/png/reward.png) | [原画](cat-share-covers/assets/references/png/reward.png) | [矢量稿](cat-share-covers/assets/references/svg/reward.svg) |
+| 成为特邀用户 | [分享图](sample/png/inviteUser.png) | [原画](cat-share-covers/assets/references/png/inviteUser.png) | [矢量稿](cat-share-covers/assets/references/svg/inviteUser.svg) |
 
 ## 目录
 
@@ -102,8 +95,13 @@
 cat-share-covers/          安装时复制这个目录
 ├── SKILL.md               创作流程、画风规范、模型建议与交付检查
 ├── agents/openai.yaml     显示名称与调用提示
-└── assets/                13 张高清原画、13 份 SVG 和原画总览
-sample/                    13 张通用分享 PNG
+└── assets/
+    ├── preview.png        原画总览
+    └── references/
+        ├── png/           13 张高清原画
+        └── svg/           13 份可编辑矢量稿
+sample/
+├── png/                   13 张通用分享图（1000 × 800）
 └── hnu/                   湖南大学首页定制示例
 ```
 
